@@ -1,5 +1,8 @@
 # Steel Surface Defect Detection — ระบบตรวจจับตำหนิพื้นผิวเหล็ก (2-Stage)
 
+[![CI](https://github.com/wongsarat7006-lang/Final-Project_Steel-Testing-/actions/workflows/ci.yml/badge.svg)](https://github.com/wongsarat7006-lang/Final-Project_Steel-Testing-/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ตรวจจับและจำแนกตำหนิบนพื้นผิวเหล็กจากภาพถ่าย โดยแบ่งเป็น 2 ขั้นตอน
 
 | Stage | หน้าที่ | โมเดล |
@@ -14,7 +17,9 @@
         ผลลัพธ์ ◀── วาดกรอบ + ป้ายไทย ◀── [Stage 2: YOLO11] ◀──┘
 ```
 
-โปรเจคนี้ใช้คู่กับ repo `ml-dms-dataset` (โค้ดต้นฉบับของ Stage 1) — ไฟล์โมเดล `DMS46_v1.pt` ถูก copy มาไว้ใน repo นี้แล้ว
+โปรเจคนี้ใช้คู่กับ repo `ml-dms-dataset` (โค้ดต้นฉบับของ Stage 1) — ไฟล์โมเดล `DMS46_v1.pt`
+**ไม่ได้ติดตาม git** (ไฟล์ `.pt` ถูก ignore เพราะใหญ่เกิน GitHub) ต้องดาวน์โหลด/แปลงเอง
+จาก [apple/ml-dms-dataset](https://github.com/apple/ml-dms-dataset) แล้ววางไว้ที่ root ของ repo นี้ก่อนรัน `pipeline.py` / `app.py`
 
 ### 2 ราง โมเดล Stage 2 (แยกกันชัด)
 
@@ -603,3 +608,10 @@ python evaluate.py --mode stage2   # วัดผลซ้ำ
 - NEU surface defect dataset (Roboflow: pavithraa-sekar/neu-surface-defect-dataset, CC BY 4.0)
 - Rust & Crack datasets (Roboflow)
 - [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics)
+
+---
+
+## License
+
+โค้ดในโปรเจคนี้เผยแพร่ภายใต้ [MIT License](LICENSE) โมเดล pre-trained และ dataset ภายนอก
+ที่ใช้ยังคงอยู่ภายใต้สัญญาอนุญาตของเจ้าของเดิม (ดูหัวข้อ Credits ด้านบน)
