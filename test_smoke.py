@@ -22,7 +22,7 @@ def check(name, fn):
     try:
         fn()
         print(f"  PASS  {name}")
-    except Exception as e:
+    except (Exception, SystemExit) as e:
         _fail.append(name)
         print(f"  FAIL  {name}: {e}")
         traceback.print_exc()
