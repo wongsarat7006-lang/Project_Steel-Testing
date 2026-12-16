@@ -108,7 +108,7 @@ def main():
                             "dhash_dist": d, "cosine": round(cos, 4),
                         })
                         na += 1
-        print(f"  {a:5s} ↔ {b:5s}: พบคู่ยืนยัน {na}")
+        print(f"  {a:5s} <-> {b:5s}: พบคู่ยืนยัน {na}")
 
     findings.sort(key=lambda f: (-f["cosine"], f["dhash_dist"]))
     print(f"\nรวมคู่ที่ยืนยันว่าเป็นภาพเดียวกัน/เกือบเหมือน ข้าม split: {len(findings)}")
@@ -130,10 +130,10 @@ def main():
         print(f"\nเขียน: {out}")
 
     if findings:
-        print("\n⚠  พบภาพคร่อม split — ควร re-split ให้ภาพซ้ำอยู่ split เดียวกัน "
+        print("\n[!] พบภาพคร่อม split — ควร re-split ให้ภาพซ้ำอยู่ split เดียวกัน "
               "แล้วเทรน/วัดผลใหม่ ก่อนอ้างตัวเลขในเล่ม")
     else:
-        print("\n✓ ไม่พบภาพรั่วข้าม split ที่เกณฑ์นี้")
+        print("\n[OK] ไม่พบภาพรั่วข้าม split ที่เกณฑ์นี้")
 
 
 if __name__ == "__main__":

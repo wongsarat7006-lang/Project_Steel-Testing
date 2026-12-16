@@ -59,7 +59,7 @@ def main():
     imgs = [p for p in sorted(src.iterdir()) if p.suffix.lower() in P.IMAGE_EXTS]
     if not imgs:
         raise SystemExit(f"ไม่พบไฟล์ภาพใน {src}")
-    print(f"พบ {len(imgs)} ภาพ — ร่าง label ที่ conf ≥ {args.conf}\n")
+    print(f"พบ {len(imgs)} ภาพ — ร่าง label ที่ conf >= {args.conf}\n")
 
     total_boxes = 0
     per_class = {c: 0 for c in CLASSES}

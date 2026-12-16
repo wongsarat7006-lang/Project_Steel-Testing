@@ -35,7 +35,7 @@ def mean_std(xs):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="รวมผลหลาย seed เป็น mean ± std")
+    ap = argparse.ArgumentParser(description="รวมผลหลาย seed เป็น mean +/- std")
     ap.add_argument("files", nargs="*", help="ไฟล์ results/stage2_*.json")
     ap.add_argument("--glob", default=None, help="pattern แทนการระบุไฟล์ทีละตัว")
     ap.add_argument("--out", default=None)
@@ -79,7 +79,7 @@ def main():
     for k in metrics:
         o = overall[k]
         print(f"{k:<12}{o['mean']:>10.4f}{o['std']:>9.4f}   {o['values']}")
-    print(f"\n{'class':<16}{'mAP50 mean':>12}{'±std':>9}{'recall mean':>13}{'±std':>9}")
+    print(f"\n{'class':<16}{'mAP50 mean':>12}{'+/-std':>9}{'recall mean':>13}{'+/-std':>9}")
     for cls, r in per_class.items():
         print(f"{cls:<16}{r['mAP50']['mean']:>12.4f}{r['mAP50']['std']:>9.4f}"
               f"{r['recall']['mean']:>13.4f}{r['recall']['std']:>9.4f}")

@@ -158,7 +158,7 @@ def load_models(device: str):
         train_data = ""
     stage2_model._steel_gray = "gray" in train_data.lower()
     if stage2_model._steel_gray:
-        print("  (Stage 2 เทรนบน grayscale → จะแปลง crop เป็น grayscale ก่อนตรวจ)")
+        print("  (Stage 2 เทรนบน grayscale -> จะแปลง crop เป็น grayscale ก่อนตรวจ)")
 
     print("โหลดโมเดลครบแล้ว\n")
     return stage1_model, stage2_model
