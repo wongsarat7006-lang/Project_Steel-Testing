@@ -1,6 +1,6 @@
 # Steel Surface Defect Detection — ระบบตรวจจับตำหนิพื้นผิวเหล็ก (2-Stage)
 
-[![CI](https://github.com/wongsarat7006-lang/Final-Project_Steel-Testing-/actions/workflows/ci.yml/badge.svg)](https://github.com/wongsarat7006-lang/Final-Project_Steel-Testing-/actions/workflows/ci.yml)
+[![CI](https://github.com/wongsarat7006-lang/Project_Steel-Testing/actions/workflows/ci.yml/badge.svg)](https://github.com/wongsarat7006-lang/Project_Steel-Testing/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ตรวจจับและจำแนกตำหนิบนพื้นผิวเหล็กจากภาพถ่าย โดยแบ่งเป็น 2 ขั้นตอน
